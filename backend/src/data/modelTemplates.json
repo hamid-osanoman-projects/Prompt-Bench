@@ -1,0 +1,32 @@
+{
+    "GPT-4": {
+        "style": "Expert Developer",
+        "instructions": "Write only code, no explanations. Include comments where necessary.",
+        "format": "JSX/React for frontend, Node.js for backend",
+        "max_tokens": 500
+    },
+    "Claude": {
+        "style": "Step-by-Step",
+        "instructions": "Provide clear, step-by-step instructions or code. Avoid external libraries.",
+        "format": "Readable code with comments",
+        "max_tokens": 600
+    },
+    "Gemini-Flash": {
+        "style": "Concise and Efficient",
+        "instructions": "Generate concise, efficient, and executable code. Optimize for speed and clarity.",
+        "format": "JSX for frontend, Python/Node.js for backend",
+        "max_tokens": 400
+    },
+    "Llama-3": {
+        "style": "Direct and Technical",
+        "instructions": "Be direct and technical. Focus on performance and best practices.",
+        "format": "Markdown with high-quality code blocks",
+        "max_tokens": 500
+    },
+    "Default": {
+        "style": "Standard AI",
+        "instructions": "Follow standard AI output, concise and clear.",
+        "format": "Plain text or code",
+        "max_tokens": 500
+    }
+}
